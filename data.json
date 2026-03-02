@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Germany",
+    "population": 81770900,
+    "region": "Europe",
+    "capital": "Berlin",
+    "flag": "Flag_of_Germany.svg.png"
+  },
+  {
+    "name": "USA",
+    "population": 329466285,
+    "region": "Americas",
+    "capital": "Washington, D.C.",
+    "flag": "usa.png"
+  },
+  {
+    "name": "Brazil",
+    "population": 211000000,
+    "region": "Americas",
+    "capital": "Brasília",
+    "flag": "Flag_of_Brazil.svg.png"
+  },
+  {
+    "name": "Iceland",
+    "population": 366425,
+    "region": "Europe",
+    "capital": "Reykjavik",
+    "flag": "Flag_of_Iceland.png"
+  },
+  {
+    "name": "Afghanistan",
+    "population": 38928000,
+    "region": "Asia",
+    "capital": "Kabul",
+    "flag": "Flag-Afghanistan.webp"
+  },
+  {
+    "name": "Åland Islands",
+    "population": 29884,
+    "region": "Europe",
+    "capital": "Mariehamn",
+    "flag": "Flag_of_Åland.png"
+  },
+  {
+    "name": "Albania",
+    "population": 2877797,
+    "region": "Europe",
+    "capital": "Tirana",
+    "flag": "Flag_of_Albania.svg.png"
+  },
+  {
+    "name": "Algeria",
+    "population": 43851044,
+    "region": "Africa",
+    "capital": "Algiers",
+    "flag": "Flag_of_Algeria.svg.webp"
+  },
+  {
+    "name": "Kazakhstan",
+    "population": 19644100,
+    "region": "Asia",
+    "capital": "Astana",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/3840px-Flag_of_Kazakhstan.svg.png"
+  },
+  {
+    "name": "Japan",
+    "population": 125800000,
+    "region": "Asia",
+    "capital": "Tokyo",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/330px-Flag_of_Japan.svg.png"
+  },
+  {
+    "name": "France",
+    "population": 67391000,
+    "region": "Europe",
+    "capital": "Paris",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/330px-Flag_of_France.svg.png"
+  },
+  {
+    "name": "Australia",
+    "population": 25687041,
+    "region": "Oceania",
+    "capital": "Canberra",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Australia.svg/1280px-Flag_of_Australia.svg.png"
+  },
+  {
+    "name": "Egypt",
+    "population": 102334404,
+    "region": "Africa",
+    "capital": "Cairo",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/330px-Flag_of_Egypt.svg.png"
+  },
+  {
+    "name": "Canada",
+    "population": 38008005,
+    "region": "Americas",
+    "capital": "Ottawa",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+  },
+  {
+    "name": "South Korea",
+    "population": 51780579,
+    "region": "Asia",
+    "capital": "Seoul",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/330px-Flag_of_South_Korea.svg.png"
+  },
+  {
+    "name": "Turkey",
+    "population": 84339067,
+    "region": "Asia",
+    "capital": "Ankara",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Turkey.svg"
+  },
+  {
+    "name": "Italy",
+    "population": 59550000,
+    "region": "Europe",
+    "capital": "Rome",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/960px-Flag_of_Italy.svg.png"
+  },
+  {
+    "name": "China",
+    "population": 1402112000,
+    "region": "Asia",
+    "capital": "Beijing",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/330px-Flag_of_the_People%27s_Republic_of_China.svg.png"
+  },
+  {
+    "name": "India",
+    "population": 1380004385,
+    "region": "Asia",
+    "capital": "New Delhi",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/1280px-Flag_of_India.svg.png"
+  },
+  {
+    "name": "United Kingdom",
+    "population": 67081000,
+    "region": "Europe",
+    "capital": "London",
+    "flag": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Flag_of_the_United_Kingdom.svg/330px-Flag_of_the_United_Kingdom.svg.png"
+  },
+  {
+    "name": "Mexico",
+    "population": 126014024,
+    "region": "Americas",
+    "capital": "Mexico City",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/960px-Flag_of_Mexico.svg.png?20250615041459"
+  },
+  {
+    "name": "Spain",
+    "population": 47350000,
+    "region": "Europe",
+    "capital": "Madrid",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1280px-Flag_of_Spain.svg.png"
+  },
+  {
+    "name": "Argentina",
+    "population": 45195777,
+    "region": "Americas",
+    "capital": "Buenos Aires",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/1280px-Flag_of_Argentina.svg.png"
+  },
+  {
+    "name": "Norway",
+    "population": 5391369,
+    "region": "Europe",
+    "capital": "Oslo",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/3840px-Flag_of_Norway.svg.png"
+  },
+  {
+    "name": "Switzerland",
+    "population": 8636892,
+    "region": "Europe",
+    "capital": "Bern",
+    "flag": "https://content.app-sources.com/s/39330979433008693/uploads/store/Switzerland-flag-1-5957046.jpg"
+  },
+  {
+    "name": "South Africa",
+    "population": 59308690,
+    "region": "Africa",
+    "capital": "Pretoria",
+    "flag": "https://cdn.britannica.com/27/4227-004-32423B42/Flag-South-Africa.jpg"
+  },
+  {
+    "name": "New Zealand",
+    "population": 5084300,
+    "region": "Oceania",
+    "capital": "Wellington",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/3840px-Flag_of_New_Zealand.svg.png"
+  },
+  {
+    "name": "Uzbekistan",
+    "population": 34232050,
+    "region": "Asia",
+    "capital": "Tashkent",
+    "flag": "https://cdn.britannica.com/47/7247-050-BEEDE5E3/Flag-Uzbekistan.jpg"
+  },
+  {
+    "name": "Saudi Arabia",
+    "population": 34813871,
+    "region": "Asia",
+    "capital": "Riyadh",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/1280px-Flag_of_Saudi_Arabia.svg.png"
+  },
+  {
+    "name": "Singapore",
+    "population": 5685807,
+    "region": "Asia",
+    "capital": "Singapore",
+    "flag": "https://cdn.britannica.com/36/4036-050-37052A78/Flag-Singapore.jpg"
+  }
+]
